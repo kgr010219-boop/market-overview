@@ -1,0 +1,173 @@
+<!-- TradingView Widget BEGIN -->
+<div class="tradingview-widget-container">
+  <div class="tradingview-widget-container__widget"></div>
+  <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/markets/" rel="noopener nofollow" target="_blank"><span class="blue-text">Market summary</span></a><span class="trademark"> by TradingView</span></div>
+  <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>
+  {
+  "colorTheme": "light",
+  "locale": "en",
+  "largeChartUrl": "",
+  "isTransparent": false,
+  "showSymbolLogo": true,
+  "backgroundColor": "#ffffff",
+  "support_host": "https://www.tradingview.com",
+  "width": 380,
+  "height": 670,
+  "symbolsGroups": [
+    {
+      "name": "Indices",
+      "symbols": [
+        {
+          "name": "SP:SPX",
+          "displayName": "S&P 500 "
+        },
+        {
+          "name": "NASDAQ:NDX",
+          "displayName": "Nasdaq 100"
+        },
+        {
+          "name": "DJ:DJI",
+          "displayName": "Dowjones Index"
+        },
+        {
+          "name": "FRED:NIKKEI225",
+          "displayName": "Nikkei 225"
+        },
+        {
+          "name": "KRX:KOSPI",
+          "displayName": "KOSPI"
+        },
+        {
+          "name": "HSI:HSI",
+          "displayName": "Hang seng"
+        }
+      ]
+    },
+    {
+      "name": "Futures",
+      "symbols": [
+        {
+          "name": "CME_MINI:NQ1!",
+          "displayName": "Nasdaq future"
+        },
+        {
+          "name": "CME_MINI:ES1!",
+          "displayName": "S&P 500 future"
+        },
+        {
+          "name": "KRX:K2I1!",
+          "displayName": "KOSPI 200"
+        },
+        {
+          "name": "MCX:GOLD1!",
+          "displayName": "Gold"
+        },
+        {
+          "name": "MATBAROFEX:WTI1!",
+          "displayName": "WTI"
+        },
+        {
+          "name": "NYMEX:BB1!",
+          "displayName": "Brent"
+        },
+        {
+          "name": "MCX:COPPER1!",
+          "displayName": "Copper"
+        },
+        {
+          "name": "COINBASE:BTCUSD",
+          "displayName": "BTCUSD"
+        },
+        {
+          "name": "COINBASE:ETHUSD",
+          "displayName": "ETHUSD"
+        }
+      ]
+    },
+    {
+      "name": "Bonds",
+      "symbols": [
+        {
+          "name": "TVC:US02Y",
+          "displayName": "US2YR"
+        },
+        {
+          "name": "TVC:US10Y",
+          "displayName": "US10YR"
+        },
+        {
+          "name": "TVC:KR03",
+          "displayName": "SK3YR"
+        },
+        {
+          "name": "TVC:KR10",
+          "displayName": "SK10YR"
+        },
+        {
+          "name": "TVC:KR30",
+          "displayName": "SK30YR"
+        },
+        {
+          "name": "TVC:JP05Y",
+          "displayName": "JP5YR"
+        },
+        {
+          "name": "TVC:JP10Y",
+          "displayName": "JP10YR"
+        },
+        {
+          "name": "TVC:EU10Y",
+          "displayName": "EU10YR"
+        },
+        {
+          "name": "TVC:GB10Y",
+          "displayName": "GB10YR"
+        }
+      ]
+    },
+    {
+      "name": "Forex",
+      "symbols": [
+        {
+          "name": "FX:EURUSD",
+          "displayName": "EUR to USD"
+        },
+        {
+          "name": "FX:GBPUSD",
+          "displayName": "GBP to USD"
+        },
+        {
+          "name": "FX:USDJPY",
+          "displayName": "USD to JPY"
+        },
+        {
+          "name": "FX:USDCHF",
+          "displayName": "USD to CHF"
+        },
+        {
+          "name": "FX:AUDUSD",
+          "displayName": "AUD to USD"
+        },
+        {
+          "name": "FX:USDCAD",
+          "displayName": "USD to CAD"
+        },
+        {
+          "name": "ICEUS:DXY",
+          "displayName": "DXY"
+        },
+        {
+          "name": "FX_IDC:USDKRW",
+          "displayName": "USDKRW"
+        },
+        {
+          "name": "FOREXCOM:USDCNH",
+          "displayName": "USDCNH"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</div>
+<!-- TradingView Widget END -->
